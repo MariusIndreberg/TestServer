@@ -1,0 +1,43 @@
+@{
+    ViewData["Title"] = "About";
+}
+<h2>@ViewData["Title"]</h2>
+<h3>@ViewData["Message"]</h3>
+
+<div class="row">
+    <div class="col-md-8">
+        <p>
+            MySweetServer is a demonstration ASP.NET Core web application that showcases the framework's capabilities.
+            It includes modern web development practices and patterns.
+        </p>
+        
+        <h4>Features</h4>
+        <ul>
+            <li>ASP.NET Core MVC architecture</li>
+            <li>Responsive Bootstrap UI</li>
+            <li>Clean, maintainable code structure</li>
+            <li>Cross-platform compatibility</li>
+            <li>Easy to extend and customize</li>
+        </ul>
+        
+        <h4>Technology Stack</h4>
+        <ul>
+            <li><strong>Framework:</strong> ASP.NET Core 8.0</li>
+            <li><strong>Language:</strong> C#</li>
+            <li><strong>Frontend:</strong> Bootstrap 5, HTML5, CSS3</li>
+            <li><strong>Architecture:</strong> Model-View-Controller (MVC)</li>
+        </ul>
+    </div>
+    <div class="col-md-4">
+        <div class="card">
+            <div class="card-body">
+                <h5 class="card-title">Quick Stats</h5>
+                <p class="card-text">
+                    <strong>Version:</strong> 1.0.0<br>
+                    <strong>Created:</strong> @DateTime.Now.ToString("MMMM yyyy")<br>
+                    <strong>Platform:</strong> .NET 8.0
+                </p>
+            </div>
+        </div>
+    </div>
+</div>

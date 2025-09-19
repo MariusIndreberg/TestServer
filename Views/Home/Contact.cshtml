@@ -1,0 +1,53 @@
+@{
+    ViewData["Title"] = "Contact";
+}
+<h2>@ViewData["Title"]</h2>
+<h3>@ViewData["Message"]</h3>
+
+<div class="row">
+    <div class="col-md-6">
+        <h4>Get in Touch</h4>
+        <p>We'd love to hear from you! Use the form below to send us a message.</p>
+        
+        <form>
+            <div class="mb-3">
+                <label for="name" class="form-label">Name</label>
+                <input type="text" class="form-control" id="name" required>
+            </div>
+            <div class="mb-3">
+                <label for="email" class="form-label">Email</label>
+                <input type="email" class="form-control" id="email" required>
+            </div>
+            <div class="mb-3">
+                <label for="subject" class="form-label">Subject</label>
+                <input type="text" class="form-control" id="subject" required>
+            </div>
+            <div class="mb-3">
+                <label for="message" class="form-label">Message</label>
+                <textarea class="form-control" id="message" rows="5" required></textarea>
+            </div>
+            <button type="submit" class="btn btn-primary">Send Message</button>
+        </form>
+    </div>
+    <div class="col-md-6">
+        <h4>Contact Information</h4>
+        <div class="card">
+            <div class="card-body">
+                <h5 class="card-title">MySweetServer</h5>
+                <p class="card-text">
+                    <strong>📧 Email:</strong> info@mysweetserver.com<br>
+                    <strong>📞 Phone:</strong> (555) 123-4567<br>
+                    <strong>📍 Address:</strong> 123 Sweet Street<br>
+                    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Server City, SC 12345
+                </p>
+                
+                <h6 class="mt-4">Business Hours</h6>
+                <p class="card-text">
+                    <strong>Monday - Friday:</strong> 9:00 AM - 5:00 PM<br>
+                    <strong>Saturday:</strong> 10:00 AM - 2:00 PM<br>
+                    <strong>Sunday:</strong> Closed
+                </p>
+            </div>
+        </div>
+    </div>
+</div>
